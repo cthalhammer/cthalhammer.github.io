@@ -18,6 +18,10 @@ materials:
     url: "/teaching/photonics-2026/Floquet-Bloch.pdf"
   - name: "Capacitance 1D"
     url: "/teaching/photonics-2026/Capacitance1D.pdf"
+  - name: "Non-Hermitian Skin Effect"
+    url: "/teaching/photonics-2026/NHSE.pdf"
+  - name: "Non-Hermitian Skin Effect (Slides)"
+    url: "/teaching/photonics-2026/NHSE_slides.pdf"
 draft: false
 pinned: true
 tags: ["nanophotonics", "applied mathematics", "electromagnetic waves", "metamaterials", "graduate"]
